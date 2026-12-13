@@ -1,0 +1,17 @@
+{
+  "name": "duo-bingo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "둘이서 하는 단어 빙고 - 방 만들고 링크로 초대, 각자 판을 채우고 번갈아 부르기",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/rules.test.js && node test/online.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.23.0"
+  }
+}
